@@ -21,3 +21,11 @@
 
 ## Pilihan & revisi
 Draf 1 terkuat: ancaman spesifik (jadi tempat pensil = degradasi karier mug), stapler sebagai saksi kantor, beat tunggal. Direvisi lebih ketat: "pens are circling" memberi gambar visual + urgensi, "call it a career" menutup dengan twist karier. Teks final di main.ts, dihitung <159 karakter dan diuji lokal.
+
+## Revisi sesi fresh 24 Des 2026
+Teks lama (143 karakter) dinilai ulang terhadap brief. Alternatif yang dibandingkan: (A) pangkas "just"/"whole" jadi 132 karakter — lebih ketat tapi punchline datar; (B) gaya texting penuh 124 karakter — punchy tapi kehilangan "decorative cup"; (C) teks tetap, hanya restrukturisasi kode — aman tanpa kenaikan kualitas joke. Dipilih gabungan: "Empty." jadi kalimat sendiri agar terasa texting panik jam 3, aset terkuat ("decorative cup", "pens are circling", "whole career") dipertahankan, dan batas gate dijadikan konstanta `MAX_ENTRY_CHARS` di main.ts.
+
+Teks final hasil revisi (139 karakter):
+"3 PM. Empty. The stapler just called me a decorative cup, and the pens are circling. Refill me before holding them becomes my whole career."
+
+Uji lokal: `MAKEFUN_OUTPUT_DIR=/tmp/mug-out node main.ts` sukses, entry.txt terverifikasi 139 karakter (<159), tidak kosong.
