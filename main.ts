@@ -3,11 +3,15 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const text =
-  "3 PM. I'm empty, the stapler just called me a decorative cup, and the pens are circling. Refill me before holding them becomes my whole career.";
+const MAX_ENTRY_CHARS = 159;
 
-if (text.length < 1 || text.length > 159) {
-  throw new Error(`entry text must be 1-159 characters, got ${text.length}`);
+const text =
+  "3 PM. Empty. The stapler just called me a decorative cup, and the pens are circling. Refill me before holding them becomes my whole career.";
+
+if (text.length < 1 || text.length > MAX_ENTRY_CHARS) {
+  throw new Error(
+    `entry text must be 1-${MAX_ENTRY_CHARS} characters, got ${text.length}`,
+  );
 }
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
